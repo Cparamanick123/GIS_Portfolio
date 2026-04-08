@@ -1,0 +1,72 @@
+import React from "react";
+import { Card, CardContent } from "@/components/ui/card";
+import { Button } from "@/components/ui/button";
+
+export default function Portfolio() {
+  return (
+    <div className="min-h-screen bg-gray-50 p-6">
+      {/* Hero Section */}
+      <section className="text-center py-10">
+        <h1 className="text-4xl font-bold">Chinmoy Paramanick</h1>
+        <p className="text-lg mt-2">GIS Analyst | Remote Sensing Specialist</p>
+        <Button className="mt-4">Download Resume</Button>
+      </section>
+
+      {/* About Section */}
+      <section className="my-10 max-w-3xl mx-auto text-center">
+        <h2 className="text-2xl font-semibold mb-3">About Me</h2>
+        <p>
+          I am a GIS Technician with expertise in Remote Sensing, spatial analysis,
+          and drone data processing. I have completed my Master's from Central
+          University of Karnataka and work on real-world GIS projects.
+        </p>
+      </section>
+
+      {/* Projects Section */}
+      <section className="my-10">
+        <h2 className="text-2xl font-semibold text-center mb-6">Projects</h2>
+        <div className="grid md:grid-cols-3 gap-6">
+          <Card>
+            <CardContent className="p-4">
+              <h3 className="font-bold">Paddy Field Mapping</h3>
+              <p className="text-sm mt-2">Remote sensing based crop analysis using GIS techniques.</p>
+            </CardContent>
+          </Card>
+
+          <Card>
+            <CardContent className="p-4">
+              <h3 className="font-bold">Groundwater Potential Zone</h3>
+              <p className="text-sm mt-2">Multi-criteria GIS analysis for groundwater mapping.</p>
+            </CardContent>
+          </Card>
+
+          <Card>
+            <CardContent className="p-4">
+              <h3 className="font-bold">Urban Expansion Study</h3>
+              <p className="text-sm mt-2">Spatio-temporal analysis of urban growth.</p>
+            </CardContent>
+          </Card>
+        </div>
+      </section>
+
+      {/* Skills Section */}
+      <section className="my-10 text-center">
+        <h2 className="text-2xl font-semibold mb-4">Skills</h2>
+        <div className="flex flex-wrap justify-center gap-4">
+          <span className="bg-white px-4 py-2 rounded-xl shadow">ArcGIS</span>
+          <span className="bg-white px-4 py-2 rounded-xl shadow">QGIS</span>
+          <span className="bg-white px-4 py-2 rounded-xl shadow">Remote Sensing</span>
+          <span className="bg-white px-4 py-2 rounded-xl shadow">Drone Mapping</span>
+          <span className="bg-white px-4 py-2 rounded-xl shadow">Web GIS</span>
+        </div>
+      </section>
+
+      {/* Contact Section */}
+      <section className="my-10 text-center">
+        <h2 className="text-2xl font-semibold mb-3">Contact</h2>
+        <p>Email: yourmail@gmail.com</p>
+        <p>LinkedIn: linkedin.com/in/yourprofile</p>
+      </section>
+    </div>
+  );
+}
